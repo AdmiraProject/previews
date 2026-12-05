@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 156" width="140" height="156">
+<defs><filter id="s" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000" flood-opacity=".3"/></filter></defs>
+<path filter="url(#s)" d="M70 4l62 35v78l-62 35-62-35V39z" fill="#fff"/>
+<path d="M70 13l54 30.5v69L70 143l-54-30.5v-69z" fill="#C9CCDA"/>
+<g transform="translate(46 34)"><g fill="none" stroke="#101955" stroke-width="4" stroke-linecap="round"><path d="M4 44V30M18 44V20M32 44V26M46 44V8"/></g></g>
+<text x="70" y="102" text-anchor="middle" font-family="Barlow,Arial,sans-serif" font-weight="700" font-size="13" letter-spacing=".6" fill="#101955">UTILIDAD</text>
+<text x="70" y="117" text-anchor="middle" font-family="Barlow,Arial,sans-serif" font-weight="700" font-size="13" letter-spacing=".6" fill="#101955">REAL</text>
+</svg>
